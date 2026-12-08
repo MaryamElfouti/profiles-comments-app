@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  padding: 25px;
+  background: linear-gradient(135deg, #eee8ff, #fcecf5);
+  font-family: Arial, sans-serif;
+}
+
+.myContainer {
+  width: 18rem;
+  flex: 0 0 18rem;
+}
+
+.card {
+  width: 18rem;
+  height:450px ;
+  box-sizing: border-box;
+  background: white;
+  border: none;
+  border-radius: 15px;
+  padding: 12px;
+  box-shadow: 0 5px 15px rgba(75, 45, 120, 0.12);
+}
+
+.card img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.card-body {
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-height:0 ;
+}
+
+.card-text {
+  color: #51436b;
+  margin-bottom: 10px;
+}
+
+.card input {
+  max-width: 100%;
+  box-sizing: border-box;
+  border: 1px solid #d8c9ef;
+  border-radius: 7px;
+  padding: 8px;
+}
+
+.card button {
+  background: #8964c5;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  padding: 7px 12px;
+  cursor: pointer;
+}
+
+.card button:hover {
+  background: #6843a5;
+}
+.comments-List
+{
+max-height:100px ;
+overflow: auto;
+overflow-wrap:anywhere ;
+}
