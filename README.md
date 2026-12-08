@@ -52,7 +52,139 @@ Technologies utilisées
 
 ### 4. Ajout d'un commentaire
 
+
+
+
+
+
+
+
+
 ![Ajout de commentaire](./Screenshot/plusCommentaire.PNG)
+
+## Installation et lancement du projet
+
+Pour exécuter cette application sur votre ordinateur, suivez les étapes suivantes :
+
+### 1. Cloner le projet
+
+```bash
+git clone https://github.com/MaryamElfouti/profiles-comments-app.git
+```
+
+### 2. Accéder au dossier du projet
+
+```bash
+cd profiles-comments-app
+```
+
+### 3. Installer les dépendances
+
+```bash
+npm install
+```
+
+### 4. Lancer l'application
+
+```bash
+npm start
+```
+
+### 5. Accéder à l'application
+
+Une fois le serveur de développement lancé, ouvrez votre navigateur et accédez à l'adresse suivante :
+
+http://localhost:3000
+
+L'application sera alors accessible localement sur votre ordinateur.
+
+---
+
+## Conclusion
+
+Ce projet m'a permis de mettre en pratique mes connaissances en React.js et JavaScript, notamment la création de composants, la gestion des événements et les interactions avec l'utilisateur à travers un système de Likes, Dislikes et commentaires.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 Conclusion
 
 Ce projet m'a permis de pratiquer React.js, de manipuler les composants et de travailler avec les interactions utilisateur à travers les boutons et les commentaires.
