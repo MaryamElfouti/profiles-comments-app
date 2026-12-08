@@ -1,70 +1,58 @@
-# Getting Started with Create React App
+Application de Profils et Commentaires
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Description du projet
 
-## Available Scripts
+Ce projet est une application web développée avec React. Elle permet d'afficher plusieurs profils d'utilisateurs et d'interagir avec eux à travers un système de commentaires, de likes et de dislikes.
 
-In the project directory, you can run:
+L'objectif de cette application est de proposer une interface simple et intuitive qui permet aux utilisateurs d'exprimer leurs réactions et de partager leurs avis.
 
-### `npm start`
+Principe de fonctionnement
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+L'application affiche plusieurs cartes de profils contenant les informations des utilisateurs, notamment leur nom, leur prénom et leur photo.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Chaque profil permet à l'utilisateur de :
 
-### `npm test`
+- Ajouter un commentaire.
+- Aimer un profil grâce au bouton Like.
+- Ne pas aimer un profil grâce au bouton Dislike.
+- Consulter le nombre de Likes et de Dislikes.
+- Visualiser les commentaires ajoutés.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Les interactions sont affichées directement dans l'interface.
 
-### `npm run build`
+Fonctionnalités principales
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+- Affichage de plusieurs profils.
+- Système de Like avec un indicateur vert.
+- Système de Dislike avec un indicateur rouge.
+- Ajout de commentaires.
+- Affichage des commentaires sous les profils.
+- Interface simple et facile à utiliser.
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Technologies utilisées
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- React.js
+- JavaScript
+- HTML
+- CSS
 
-### `npm run eject`
+## Captures d'écran
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+### 1. Page des profils
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+![Page Profil](./Screenshot/pageProfil.PNG)
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+### 2. Affichage des profils
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+![Page Profil 2](./Screenshot/pageProfil2.PNG)
 
-## Learn More
+### 3. Système de commentaires
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+![Commentaires](./Screenshot/commentaire.PNG)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 4. Ajout d'un commentaire
 
-### Code Splitting
+![Ajout de commentaire](./Screenshot/plusCommentaire.PNG)
+Conclusion
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+Ce projet m'a permis de pratiquer React.js, de manipuler les composants et de travailler avec les interactions utilisateur à travers les boutons et les commentaires.
