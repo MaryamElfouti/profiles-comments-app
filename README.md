@@ -100,9 +100,7 @@ L'application sera alors accessible localement sur votre ordinateur.
 
 ---
 
-## Conclusion
 
-Ce projet m'a permis de mettre en pratique mes connaissances en React.js et JavaScript, notamment la création de composants, la gestion des événements et les interactions avec l'utilisateur à travers un système de Likes, Dislikes et commentaires.
 
 
 
